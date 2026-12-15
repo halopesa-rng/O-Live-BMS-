@@ -1,0 +1,3202 @@
+[
+  {
+    "name": "Tusker Lager",
+    "category": "Beer",
+    "sku": "CAT-TUSKER-LAGER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Tusker Lite",
+    "category": "Beer",
+    "sku": "CAT-TUSKER-LITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Tusker Malt",
+    "category": "Beer",
+    "sku": "CAT-TUSKER-MALT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Tusker Cider",
+    "category": "Beer",
+    "sku": "CAT-TUSKER-CIDER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "White Cap Lager",
+    "category": "Beer",
+    "sku": "CAT-WHITE-CAP-LAGER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "White Cap Crisp",
+    "category": "Beer",
+    "sku": "CAT-WHITE-CAP-CRISP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Pilsner Lager",
+    "category": "Beer",
+    "sku": "CAT-PILSNER-LAGER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Balozi Lager",
+    "category": "Beer",
+    "sku": "CAT-BALOZI-LAGER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Senator Keg",
+    "category": "Beer",
+    "sku": "CAT-SENATOR-KEG",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Guinness Foreign Extra Stout",
+    "category": "Beer",
+    "sku": "CAT-GUINNESS-FOREIGN-EXTRA-STOUT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Guinness Smooth",
+    "category": "Beer",
+    "sku": "CAT-GUINNESS-SMOOTH",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Heineken",
+    "category": "Beer",
+    "sku": "CAT-HEINEKEN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Heineken Silver",
+    "category": "Beer",
+    "sku": "CAT-HEINEKEN-SILVER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Amstel",
+    "category": "Beer",
+    "sku": "CAT-AMSTEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Amstel Lite",
+    "category": "Beer",
+    "sku": "CAT-AMSTEL-LITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Budweiser",
+    "category": "Beer",
+    "sku": "CAT-BUDWEISER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Stella Artois",
+    "category": "Beer",
+    "sku": "CAT-STELLA-ARTOIS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Corona Extra",
+    "category": "Beer",
+    "sku": "CAT-CORONA-EXTRA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Carlsberg",
+    "category": "Beer",
+    "sku": "CAT-CARLSBERG",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Carlsberg Elephant",
+    "category": "Beer",
+    "sku": "CAT-CARLSBERG-ELEPHANT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Castle Lager",
+    "category": "Beer",
+    "sku": "CAT-CASTLE-LAGER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Castle Lite",
+    "category": "Beer",
+    "sku": "CAT-CASTLE-LITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Savanna Dry",
+    "category": "Beer",
+    "sku": "CAT-SAVANNA-DRY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hunters Dry",
+    "category": "Beer",
+    "sku": "CAT-HUNTERS-DRY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hunters Gold",
+    "category": "Beer",
+    "sku": "CAT-HUNTERS-GOLD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Desperados",
+    "category": "Beer",
+    "sku": "CAT-DESPERADOS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Brewdog Punk IPA",
+    "category": "Beer",
+    "sku": "CAT-BREWDOG-PUNK-IPA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Peroni Nastro Azzurro",
+    "category": "Beer",
+    "sku": "CAT-PERONI-NASTRO-AZZURRO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Beck’s",
+    "category": "Beer",
+    "sku": "CAT-BECK-S",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Windhoek Lager",
+    "category": "Beer",
+    "sku": "CAT-WINDHOEK-LAGER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Windhoek Draught",
+    "category": "Beer",
+    "sku": "CAT-WINDHOEK-DRAUGHT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "EABL Allsopps",
+    "category": "Beer",
+    "sku": "CAT-EABL-ALLSOPPS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Smirnoff Ice",
+    "category": "Cider & RTD",
+    "sku": "CAT-SMIRNOFF-ICE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Smirnoff Ice Black",
+    "category": "Cider & RTD",
+    "sku": "CAT-SMIRNOFF-ICE-BLACK",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Breezer Orange",
+    "category": "Cider & RTD",
+    "sku": "CAT-BREEZER-ORANGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Breezer Lime",
+    "category": "Cider & RTD",
+    "sku": "CAT-BREEZER-LIME",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Breezer Pineapple",
+    "category": "Cider & RTD",
+    "sku": "CAT-BREEZER-PINEAPPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Kopparberg Strawberry Lime",
+    "category": "Cider & RTD",
+    "sku": "CAT-KOPPARBERG-STRAWBERRY-LIME",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Kopparberg Mixed Fruit",
+    "category": "Cider & RTD",
+    "sku": "CAT-KOPPARBERG-MIXED-FRUIT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Strongbow Apple",
+    "category": "Cider & RTD",
+    "sku": "CAT-STRONGBOW-APPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Savanna Angry Lemon",
+    "category": "Cider & RTD",
+    "sku": "CAT-SAVANNA-ANGRY-LEMON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hunters Choice",
+    "category": "Cider & RTD",
+    "sku": "CAT-HUNTERS-CHOICE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Mike’s Hard Lemonade",
+    "category": "Cider & RTD",
+    "sku": "CAT-MIKE-S-HARD-LEMONADE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Gordons Gin & Tonic RTD",
+    "category": "Cider & RTD",
+    "sku": "CAT-GORDONS-GIN-TONIC-RTD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jack Daniel’s & Cola RTD",
+    "category": "Cider & RTD",
+    "sku": "CAT-JACK-DANIEL-S-COLA-RTD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Johnnie Walker Red Label",
+    "category": "Whisky",
+    "sku": "CAT-JOHNNIE-WALKER-RED-LABEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Johnnie Walker Black Label",
+    "category": "Whisky",
+    "sku": "CAT-JOHNNIE-WALKER-BLACK-LABEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Johnnie Walker Double Black",
+    "category": "Whisky",
+    "sku": "CAT-JOHNNIE-WALKER-DOUBLE-BLACK",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Johnnie Walker Gold Label",
+    "category": "Whisky",
+    "sku": "CAT-JOHNNIE-WALKER-GOLD-LABEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Johnnie Walker Blue Label",
+    "category": "Whisky",
+    "sku": "CAT-JOHNNIE-WALKER-BLUE-LABEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jameson Irish Whiskey",
+    "category": "Whisky",
+    "sku": "CAT-JAMESON-IRISH-WHISKEY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jameson Black Barrel",
+    "category": "Whisky",
+    "sku": "CAT-JAMESON-BLACK-BARREL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jack Daniel’s Old No.7",
+    "category": "Whisky",
+    "sku": "CAT-JACK-DANIEL-S-OLD-NO-7",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jack Daniel’s Honey",
+    "category": "Whisky",
+    "sku": "CAT-JACK-DANIEL-S-HONEY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jack Daniel’s Fire",
+    "category": "Whisky",
+    "sku": "CAT-JACK-DANIEL-S-FIRE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chivas Regal 12",
+    "category": "Whisky",
+    "sku": "CAT-CHIVAS-REGAL-12",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chivas Regal 18",
+    "category": "Whisky",
+    "sku": "CAT-CHIVAS-REGAL-18",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ballantine’s Finest",
+    "category": "Whisky",
+    "sku": "CAT-BALLANTINE-S-FINEST",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Grant’s Triple Wood",
+    "category": "Whisky",
+    "sku": "CAT-GRANT-S-TRIPLE-WOOD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "J&B Rare",
+    "category": "Whisky",
+    "sku": "CAT-J-B-RARE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Famous Grouse",
+    "category": "Whisky",
+    "sku": "CAT-FAMOUS-GROUSE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Monkey Shoulder",
+    "category": "Whisky",
+    "sku": "CAT-MONKEY-SHOULDER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Glenfiddich 12",
+    "category": "Whisky",
+    "sku": "CAT-GLENFIDDICH-12",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Glenfiddich 15",
+    "category": "Whisky",
+    "sku": "CAT-GLENFIDDICH-15",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Glenlivet 12",
+    "category": "Whisky",
+    "sku": "CAT-GLENLIVET-12",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Macallan 12",
+    "category": "Whisky",
+    "sku": "CAT-MACALLAN-12",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Dewar’s White Label",
+    "category": "Whisky",
+    "sku": "CAT-DEWAR-S-WHITE-LABEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jim Beam Bourbon",
+    "category": "Whisky",
+    "sku": "CAT-JIM-BEAM-BOURBON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Maker’s Mark",
+    "category": "Whisky",
+    "sku": "CAT-MAKER-S-MARK",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Wild Turkey 101",
+    "category": "Whisky",
+    "sku": "CAT-WILD-TURKEY-101",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bulleit Bourbon",
+    "category": "Whisky",
+    "sku": "CAT-BULLEIT-BOURBON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Crown Royal",
+    "category": "Whisky",
+    "sku": "CAT-CROWN-ROYAL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Singleton 12",
+    "category": "Whisky",
+    "sku": "CAT-SINGLETON-12",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Teachers Highland Cream",
+    "category": "Whisky",
+    "sku": "CAT-TEACHERS-HIGHLAND-CREAM",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "William Lawson’s",
+    "category": "Whisky",
+    "sku": "CAT-WILLIAM-LAWSON-S",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Smirnoff Red Vodka",
+    "category": "Vodka",
+    "sku": "CAT-SMIRNOFF-RED-VODKA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Smirnoff Black Vodka",
+    "category": "Vodka",
+    "sku": "CAT-SMIRNOFF-BLACK-VODKA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Absolut Original",
+    "category": "Vodka",
+    "sku": "CAT-ABSOLUT-ORIGINAL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Absolut Citron",
+    "category": "Vodka",
+    "sku": "CAT-ABSOLUT-CITRON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Absolut Raspberri",
+    "category": "Vodka",
+    "sku": "CAT-ABSOLUT-RASPBERRI",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Grey Goose",
+    "category": "Vodka",
+    "sku": "CAT-GREY-GOOSE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Belvedere",
+    "category": "Vodka",
+    "sku": "CAT-BELVEDERE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ciroc Original",
+    "category": "Vodka",
+    "sku": "CAT-CIROC-ORIGINAL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ciroc Pineapple",
+    "category": "Vodka",
+    "sku": "CAT-CIROC-PINEAPPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Skyy Vodka",
+    "category": "Vodka",
+    "sku": "CAT-SKYY-VODKA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Finlandia",
+    "category": "Vodka",
+    "sku": "CAT-FINLANDIA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Stolichnaya",
+    "category": "Vodka",
+    "sku": "CAT-STOLICHNAYA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Russian Standard",
+    "category": "Vodka",
+    "sku": "CAT-RUSSIAN-STANDARD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ketel One",
+    "category": "Vodka",
+    "sku": "CAT-KETEL-ONE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Eristoff",
+    "category": "Vodka",
+    "sku": "CAT-ERISTOFF",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Gordon’s London Dry Gin",
+    "category": "Gin",
+    "sku": "CAT-GORDON-S-LONDON-DRY-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Gordon’s Pink Gin",
+    "category": "Gin",
+    "sku": "CAT-GORDON-S-PINK-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Tanqueray London Dry",
+    "category": "Gin",
+    "sku": "CAT-TANQUERAY-LONDON-DRY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Tanqueray No. Ten",
+    "category": "Gin",
+    "sku": "CAT-TANQUERAY-NO-TEN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bombay Sapphire",
+    "category": "Gin",
+    "sku": "CAT-BOMBAY-SAPPHIRE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Beefeater London Dry",
+    "category": "Gin",
+    "sku": "CAT-BEEFEATER-LONDON-DRY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hendrick’s Gin",
+    "category": "Gin",
+    "sku": "CAT-HENDRICK-S-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Roku Gin",
+    "category": "Gin",
+    "sku": "CAT-ROKU-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "The Botanist",
+    "category": "Gin",
+    "sku": "CAT-THE-BOTANIST",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Gilbey’s Gin",
+    "category": "Gin",
+    "sku": "CAT-GILBEY-S-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Kibao Gin",
+    "category": "Gin",
+    "sku": "CAT-KIBAO-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Procera Gin",
+    "category": "Gin",
+    "sku": "CAT-PROCERA-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Malfy Gin",
+    "category": "Gin",
+    "sku": "CAT-MALFY-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Aviation Gin",
+    "category": "Gin",
+    "sku": "CAT-AVIATION-GIN",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Captain Morgan Spiced Gold",
+    "category": "Rum",
+    "sku": "CAT-CAPTAIN-MORGAN-SPICED-GOLD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Captain Morgan Dark Rum",
+    "category": "Rum",
+    "sku": "CAT-CAPTAIN-MORGAN-DARK-RUM",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bacardi Carta Blanca",
+    "category": "Rum",
+    "sku": "CAT-BACARDI-CARTA-BLANCA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bacardi Black",
+    "category": "Rum",
+    "sku": "CAT-BACARDI-BLACK",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bacardi Gold",
+    "category": "Rum",
+    "sku": "CAT-BACARDI-GOLD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Malibu Coconut Rum",
+    "category": "Rum",
+    "sku": "CAT-MALIBU-COCONUT-RUM",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Havana Club 3 Year",
+    "category": "Rum",
+    "sku": "CAT-HAVANA-CLUB-3-YEAR",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Havana Club 7 Year",
+    "category": "Rum",
+    "sku": "CAT-HAVANA-CLUB-7-YEAR",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Appleton Estate",
+    "category": "Rum",
+    "sku": "CAT-APPLETON-ESTATE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Mount Gay Eclipse",
+    "category": "Rum",
+    "sku": "CAT-MOUNT-GAY-ECLIPSE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Kraken Black Spiced Rum",
+    "category": "Rum",
+    "sku": "CAT-KRAKEN-BLACK-SPICED-RUM",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Sailor Jerry",
+    "category": "Rum",
+    "sku": "CAT-SAILOR-JERRY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hennessy VS",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-HENNESSY-VS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hennessy VSOP",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-HENNESSY-VSOP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hennessy XO",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-HENNESSY-XO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Martell VS",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-MARTELL-VS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Martell VSOP",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-MARTELL-VSOP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Martell Blue Swift",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-MARTELL-BLUE-SWIFT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Rémy Martin VSOP",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-R-MY-MARTIN-VSOP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Rémy Martin XO",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-R-MY-MARTIN-XO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Courvoisier VS",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-COURVOISIER-VS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Courvoisier VSOP",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-COURVOISIER-VSOP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Camus VSOP",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-CAMUS-VSOP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "KWV 5 Year Brandy",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-KWV-5-YEAR-BRANDY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "KWV 10 Year Brandy",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-KWV-10-YEAR-BRANDY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Richot Brandy",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-RICHOT-BRANDY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Viceroy Brandy",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-VICEROY-BRANDY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Napoleon Brandy",
+    "category": "Brandy & Cognac",
+    "sku": "CAT-NAPOLEON-BRANDY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jose Cuervo Especial Silver",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-JOSE-CUERVO-ESPECIAL-SILVER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jose Cuervo Gold",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-JOSE-CUERVO-GOLD",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Olmeca Blanco",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-OLMECA-BLANCO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Olmeca Reposado",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-OLMECA-REPOSADO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Patrón Silver",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-PATR-N-SILVER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Patrón Reposado",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-PATR-N-REPOSADO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Don Julio Blanco",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-DON-JULIO-BLANCO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Don Julio 1942",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-DON-JULIO-1942",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Baileys Original",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-BAILEYS-ORIGINAL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jägermeister",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-J-GERMEISTER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Kahlúa",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-KAHL-A",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Amarula Cream",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-AMARULA-CREAM",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Campari",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-CAMPARI",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Aperol",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-APEROL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cointreau",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-COINTREAU",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Triple Sec",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-TRIPLE-SEC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Disaronno Amaretto",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-DISARONNO-AMARETTO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Malibu Liqueur",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-MALIBU-LIQUEUR",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Southern Comfort",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-SOUTHERN-COMFORT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Sambuca",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-SAMBUCA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Drambuie",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-DRAMBUIE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Grand Marnier",
+    "category": "Tequila & Liqueur",
+    "sku": "CAT-GRAND-MARNIER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "4th Street Red",
+    "category": "Wine",
+    "sku": "CAT-4TH-STREET-RED",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "4th Street White",
+    "category": "Wine",
+    "sku": "CAT-4TH-STREET-WHITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "4th Street Sweet Rosé",
+    "category": "Wine",
+    "sku": "CAT-4TH-STREET-SWEET-ROS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Drostdy-Hof Claret",
+    "category": "Wine",
+    "sku": "CAT-DROSTDY-HOF-CLARET",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Drostdy-Hof Chardonnay",
+    "category": "Wine",
+    "sku": "CAT-DROSTDY-HOF-CHARDONNAY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Nederburg Cabernet Sauvignon",
+    "category": "Wine",
+    "sku": "CAT-NEDERBURG-CABERNET-SAUVIGNON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Nederburg Merlot",
+    "category": "Wine",
+    "sku": "CAT-NEDERBURG-MERLOT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Nederburg Sauvignon Blanc",
+    "category": "Wine",
+    "sku": "CAT-NEDERBURG-SAUVIGNON-BLANC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Nederburg Rosé",
+    "category": "Wine",
+    "sku": "CAT-NEDERBURG-ROS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Two Oceans Cabernet Sauvignon",
+    "category": "Wine",
+    "sku": "CAT-TWO-OCEANS-CABERNET-SAUVIGNON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Two Oceans Sauvignon Blanc",
+    "category": "Wine",
+    "sku": "CAT-TWO-OCEANS-SAUVIGNON-BLANC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Two Oceans Chardonnay",
+    "category": "Wine",
+    "sku": "CAT-TWO-OCEANS-CHARDONNAY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Robertson Winery Pinotage",
+    "category": "Wine",
+    "sku": "CAT-ROBERTSON-WINERY-PINOTAGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Robertson Winery Sweet Red",
+    "category": "Wine",
+    "sku": "CAT-ROBERTSON-WINERY-SWEET-RED",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "KWV Classic Collection Shiraz",
+    "category": "Wine",
+    "sku": "CAT-KWV-CLASSIC-COLLECTION-SHIRAZ",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "KWV Chardonnay",
+    "category": "Wine",
+    "sku": "CAT-KWV-CHARDONNAY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Namaqua Rosé",
+    "category": "Wine",
+    "sku": "CAT-NAMAQUA-ROS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chamdor Red",
+    "category": "Wine",
+    "sku": "CAT-CHAMDOR-RED",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chamdor White",
+    "category": "Wine",
+    "sku": "CAT-CHAMDOR-WHITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cellar Cask Red",
+    "category": "Wine",
+    "sku": "CAT-CELLAR-CASK-RED",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cellar Cask White",
+    "category": "Wine",
+    "sku": "CAT-CELLAR-CASK-WHITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Yellow Tail Shiraz",
+    "category": "Wine",
+    "sku": "CAT-YELLOW-TAIL-SHIRAZ",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Yellow Tail Chardonnay",
+    "category": "Wine",
+    "sku": "CAT-YELLOW-TAIL-CHARDONNAY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hardys VR Cabernet",
+    "category": "Wine",
+    "sku": "CAT-HARDYS-VR-CABERNET",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Jacob’s Creek Shiraz",
+    "category": "Wine",
+    "sku": "CAT-JACOB-S-CREEK-SHIRAZ",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Casillero del Diablo",
+    "category": "Wine",
+    "sku": "CAT-CASILLERO-DEL-DIABLO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Barefoot Moscato",
+    "category": "Wine",
+    "sku": "CAT-BAREFOOT-MOSCATO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Moët & Chandon Brut",
+    "category": "Wine",
+    "sku": "CAT-MO-T-CHANDON-BRUT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Veuve Clicquot Yellow Label",
+    "category": "Wine",
+    "sku": "CAT-VEUVE-CLICQUOT-YELLOW-LABEL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Freixenet Cava",
+    "category": "Wine",
+    "sku": "CAT-FREIXENET-CAVA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Martini Asti",
+    "category": "Wine",
+    "sku": "CAT-MARTINI-ASTI",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Moët & Chandon Nectar",
+    "category": "Sparkling Wine",
+    "sku": "CAT-MO-T-CHANDON-NECTAR",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Moët & Chandon Rosé",
+    "category": "Sparkling Wine",
+    "sku": "CAT-MO-T-CHANDON-ROS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Veuve Clicquot Rosé",
+    "category": "Sparkling Wine",
+    "sku": "CAT-VEUVE-CLICQUOT-ROS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Dom Pérignon Vintage",
+    "category": "Sparkling Wine",
+    "sku": "CAT-DOM-P-RIGNON-VINTAGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "G.H. Mumm Cordon Rouge",
+    "category": "Sparkling Wine",
+    "sku": "CAT-G-H-MUMM-CORDON-ROUGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chandon Brut",
+    "category": "Sparkling Wine",
+    "sku": "CAT-CHANDON-BRUT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Boschendal Brut",
+    "category": "Sparkling Wine",
+    "sku": "CAT-BOSCHENDAL-BRUT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "JC Le Roux Le Domaine",
+    "category": "Sparkling Wine",
+    "sku": "CAT-JC-LE-ROUX-LE-DOMAINE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "JC Le Roux La Fleurette",
+    "category": "Sparkling Wine",
+    "sku": "CAT-JC-LE-ROUX-LA-FLEURETTE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Coca-Cola 300ml",
+    "category": "Soft Drinks",
+    "sku": "CAT-COCA-COLA-300ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Coca-Cola 500ml",
+    "category": "Soft Drinks",
+    "sku": "CAT-COCA-COLA-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Coca-Cola 1L",
+    "category": "Soft Drinks",
+    "sku": "CAT-COCA-COLA-1L",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Coca-Cola 2L",
+    "category": "Soft Drinks",
+    "sku": "CAT-COCA-COLA-2L",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Coca-Cola Zero",
+    "category": "Soft Drinks",
+    "sku": "CAT-COCA-COLA-ZERO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fanta Orange",
+    "category": "Soft Drinks",
+    "sku": "CAT-FANTA-ORANGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fanta Blackcurrant",
+    "category": "Soft Drinks",
+    "sku": "CAT-FANTA-BLACKCURRANT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fanta Pineapple",
+    "category": "Soft Drinks",
+    "sku": "CAT-FANTA-PINEAPPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Sprite",
+    "category": "Soft Drinks",
+    "sku": "CAT-SPRITE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Sprite Zero",
+    "category": "Soft Drinks",
+    "sku": "CAT-SPRITE-ZERO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Stoney Tangawizi",
+    "category": "Soft Drinks",
+    "sku": "CAT-STONEY-TANGAWIZI",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Krest Bitter Lemon",
+    "category": "Soft Drinks",
+    "sku": "CAT-KREST-BITTER-LEMON",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Schweppes Tonic Water",
+    "category": "Soft Drinks",
+    "sku": "CAT-SCHWEPPES-TONIC-WATER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Schweppes Soda Water",
+    "category": "Soft Drinks",
+    "sku": "CAT-SCHWEPPES-SODA-WATER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Schweppes Ginger Ale",
+    "category": "Soft Drinks",
+    "sku": "CAT-SCHWEPPES-GINGER-ALE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Pepsi",
+    "category": "Soft Drinks",
+    "sku": "CAT-PEPSI",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Pepsi Max",
+    "category": "Soft Drinks",
+    "sku": "CAT-PEPSI-MAX",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Mirinda Orange",
+    "category": "Soft Drinks",
+    "sku": "CAT-MIRINDA-ORANGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Mirinda Blackcurrant",
+    "category": "Soft Drinks",
+    "sku": "CAT-MIRINDA-BLACKCURRANT",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "7UP",
+    "category": "Soft Drinks",
+    "sku": "CAT-7UP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Mountain Dew",
+    "category": "Soft Drinks",
+    "sku": "CAT-MOUNTAIN-DEW",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fayrouz",
+    "category": "Soft Drinks",
+    "sku": "CAT-FAYROUZ",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bitter Kas",
+    "category": "Soft Drinks",
+    "sku": "CAT-BITTER-KAS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Red Bull Cola",
+    "category": "Soft Drinks",
+    "sku": "CAT-RED-BULL-COLA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Keringet Water 500ml",
+    "category": "Water",
+    "sku": "CAT-KERINGET-WATER-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Keringet Water 1L",
+    "category": "Water",
+    "sku": "CAT-KERINGET-WATER-1L",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Keringet Water 1.5L",
+    "category": "Water",
+    "sku": "CAT-KERINGET-WATER-1-5L",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Dasani Water 500ml",
+    "category": "Water",
+    "sku": "CAT-DASANI-WATER-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Dasani Water 1L",
+    "category": "Water",
+    "sku": "CAT-DASANI-WATER-1L",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Dasani Water 1.5L",
+    "category": "Water",
+    "sku": "CAT-DASANI-WATER-1-5L",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Aquafina 500ml",
+    "category": "Water",
+    "sku": "CAT-AQUAFINA-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Aquamist 500ml",
+    "category": "Water",
+    "sku": "CAT-AQUAMIST-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Highlands Water 500ml",
+    "category": "Water",
+    "sku": "CAT-HIGHLANDS-WATER-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Kilimanjaro Water 500ml",
+    "category": "Water",
+    "sku": "CAT-KILIMANJARO-WATER-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Quencher Water 500ml",
+    "category": "Water",
+    "sku": "CAT-QUENCHER-WATER-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bottled Soda Water 500ml",
+    "category": "Water",
+    "sku": "CAT-BOTTLED-SODA-WATER-500ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Minute Maid Orange",
+    "category": "Juice",
+    "sku": "CAT-MINUTE-MAID-ORANGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Minute Maid Mango",
+    "category": "Juice",
+    "sku": "CAT-MINUTE-MAID-MANGO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Minute Maid Tropical",
+    "category": "Juice",
+    "sku": "CAT-MINUTE-MAID-TROPICAL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Del Monte Orange",
+    "category": "Juice",
+    "sku": "CAT-DEL-MONTE-ORANGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Del Monte Pineapple",
+    "category": "Juice",
+    "sku": "CAT-DEL-MONTE-PINEAPPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Del Monte Mango",
+    "category": "Juice",
+    "sku": "CAT-DEL-MONTE-MANGO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ceres Apple",
+    "category": "Juice",
+    "sku": "CAT-CERES-APPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ceres Cranberry",
+    "category": "Juice",
+    "sku": "CAT-CERES-CRANBERRY",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ceres Guava",
+    "category": "Juice",
+    "sku": "CAT-CERES-GUAVA",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Afia Mango",
+    "category": "Juice",
+    "sku": "CAT-AFIA-MANGO",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Afia Apple",
+    "category": "Juice",
+    "sku": "CAT-AFIA-APPLE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Afia Tropical",
+    "category": "Juice",
+    "sku": "CAT-AFIA-TROPICAL",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Pick N Peel Orange",
+    "category": "Juice",
+    "sku": "CAT-PICK-N-PEEL-ORANGE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Freshly squeezed orange juice",
+    "category": "Juice",
+    "sku": "CAT-FRESHLY-SQUEEZED-ORANGE-JUICE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Freshly squeezed passion juice",
+    "category": "Juice",
+    "sku": "CAT-FRESHLY-SQUEEZED-PASSION-JUICE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Freshly squeezed mango juice",
+    "category": "Juice",
+    "sku": "CAT-FRESHLY-SQUEEZED-MANGO-JUICE",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fresh juice jug",
+    "category": "Juice",
+    "sku": "CAT-FRESH-JUICE-JUG",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Red Bull 250ml",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-RED-BULL-250ML",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Red Bull Sugarfree",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-RED-BULL-SUGARFREE",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Monster Energy Original",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-MONSTER-ENERGY-ORIGINAL",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Monster Mango Loco",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-MONSTER-MANGO-LOCO",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Monster Ultra",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-MONSTER-ULTRA",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Predator Energy",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-PREDATOR-ENERGY",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Power Play Energy",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-POWER-PLAY-ENERGY",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "V Power Energy",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-V-POWER-ENERGY",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Score Energy",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-SCORE-ENERGY",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Sting Energy",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-STING-ENERGY",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Lucozade Energy",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-LUCOZADE-ENERGY",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Lucozade Sport",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-LUCOZADE-SPORT",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Powerade Mountain Blast",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-POWERADE-MOUNTAIN-BLAST",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Powerade Orange",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-POWERADE-ORANGE",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Gatorade Blue",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-GATORADE-BLUE",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Gatorade Orange",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-GATORADE-ORANGE",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Isotonic Sports Drink",
+    "category": "Energy & Sports Drinks",
+    "sku": "CAT-ISOTONIC-SPORTS-DRINK",
+    "unit": "can",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Schweppes Tonic 200ml",
+    "category": "Mixers",
+    "sku": "CAT-SCHWEPPES-TONIC-200ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Schweppes Soda 200ml",
+    "category": "Mixers",
+    "sku": "CAT-SCHWEPPES-SODA-200ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Schweppes Ginger Ale 200ml",
+    "category": "Mixers",
+    "sku": "CAT-SCHWEPPES-GINGER-ALE-200ML",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fever-Tree Indian Tonic",
+    "category": "Mixers",
+    "sku": "CAT-FEVER-TREE-INDIAN-TONIC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fever-Tree Mediterranean Tonic",
+    "category": "Mixers",
+    "sku": "CAT-FEVER-TREE-MEDITERRANEAN-TONIC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fever-Tree Ginger Beer",
+    "category": "Mixers",
+    "sku": "CAT-FEVER-TREE-GINGER-BEER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Fever-Tree Soda Water",
+    "category": "Mixers",
+    "sku": "CAT-FEVER-TREE-SODA-WATER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Thomas Henry Tonic",
+    "category": "Mixers",
+    "sku": "CAT-THOMAS-HENRY-TONIC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Evervess Tonic",
+    "category": "Mixers",
+    "sku": "CAT-EVERVESS-TONIC",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bitter Lemon Mixer",
+    "category": "Mixers",
+    "sku": "CAT-BITTER-LEMON-MIXER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Ginger Beer Mixer",
+    "category": "Mixers",
+    "sku": "CAT-GINGER-BEER-MIXER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cranberry Mixer",
+    "category": "Mixers",
+    "sku": "CAT-CRANBERRY-MIXER",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Margarita Mix",
+    "category": "Mixers",
+    "sku": "CAT-MARGARITA-MIX",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Piña Colada Mix",
+    "category": "Mixers",
+    "sku": "CAT-PI-A-COLADA-MIX",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Grenadine Syrup",
+    "category": "Mixers",
+    "sku": "CAT-GRENADINE-SYRUP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Simple Syrup",
+    "category": "Mixers",
+    "sku": "CAT-SIMPLE-SYRUP",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Angostura Bitters",
+    "category": "Mixers",
+    "sku": "CAT-ANGOSTURA-BITTERS",
+    "unit": "bottle",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Salted Peanuts",
+    "category": "Snacks",
+    "sku": "CAT-SALTED-PEANUTS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chilli Peanuts",
+    "category": "Snacks",
+    "sku": "CAT-CHILLI-PEANUTS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cashew Nuts",
+    "category": "Snacks",
+    "sku": "CAT-CASHEW-NUTS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Mixed Nuts",
+    "category": "Snacks",
+    "sku": "CAT-MIXED-NUTS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Potato Crisps",
+    "category": "Snacks",
+    "sku": "CAT-POTATO-CRISPS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Salt & Vinegar Crisps",
+    "category": "Snacks",
+    "sku": "CAT-SALT-VINEGAR-CRISPS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cheese Crisps",
+    "category": "Snacks",
+    "sku": "CAT-CHEESE-CRISPS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Plantain Chips",
+    "category": "Snacks",
+    "sku": "CAT-PLANTAIN-CHIPS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Popcorn",
+    "category": "Snacks",
+    "sku": "CAT-POPCORN",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Beef Sausage",
+    "category": "Snacks",
+    "sku": "CAT-BEEF-SAUSAGE",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Smokie",
+    "category": "Snacks",
+    "sku": "CAT-SMOKIE",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chicken Wings",
+    "category": "Snacks",
+    "sku": "CAT-CHICKEN-WINGS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chips",
+    "category": "Snacks",
+    "sku": "CAT-CHIPS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Masala Chips",
+    "category": "Snacks",
+    "sku": "CAT-MASALA-CHIPS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Samosa",
+    "category": "Snacks",
+    "sku": "CAT-SAMOSA",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Spring Rolls",
+    "category": "Snacks",
+    "sku": "CAT-SPRING-ROLLS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Bhajia",
+    "category": "Snacks",
+    "sku": "CAT-BHAJIA",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Nyama Choma Portion",
+    "category": "Snacks",
+    "sku": "CAT-NYAMA-CHOMA-PORTION",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Grilled Chicken Portion",
+    "category": "Snacks",
+    "sku": "CAT-GRILLED-CHICKEN-PORTION",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Beef Burger",
+    "category": "Snacks",
+    "sku": "CAT-BEEF-BURGER",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chicken Burger",
+    "category": "Snacks",
+    "sku": "CAT-CHICKEN-BURGER",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Club Sandwich",
+    "category": "Snacks",
+    "sku": "CAT-CLUB-SANDWICH",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Pizza Slice",
+    "category": "Snacks",
+    "sku": "CAT-PIZZA-SLICE",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Sausage Roll",
+    "category": "Snacks",
+    "sku": "CAT-SAUSAGE-ROLL",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Beef Pie",
+    "category": "Snacks",
+    "sku": "CAT-BEEF-PIE",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chicken Pie",
+    "category": "Snacks",
+    "sku": "CAT-CHICKEN-PIE",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chocolate Bar",
+    "category": "Snacks",
+    "sku": "CAT-CHOCOLATE-BAR",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Assorted Biscuits",
+    "category": "Snacks",
+    "sku": "CAT-ASSORTED-BISCUITS",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Chewing Gum",
+    "category": "Snacks",
+    "sku": "CAT-CHEWING-GUM",
+    "unit": "pack",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Black Tea",
+    "category": "Hot Drinks",
+    "sku": "CAT-BLACK-TEA",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "African Tea",
+    "category": "Hot Drinks",
+    "sku": "CAT-AFRICAN-TEA",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Masala Tea",
+    "category": "Hot Drinks",
+    "sku": "CAT-MASALA-TEA",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Coffee",
+    "category": "Hot Drinks",
+    "sku": "CAT-COFFEE",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Espresso",
+    "category": "Hot Drinks",
+    "sku": "CAT-ESPRESSO",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Cappuccino",
+    "category": "Hot Drinks",
+    "sku": "CAT-CAPPUCCINO",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Latte",
+    "category": "Hot Drinks",
+    "sku": "CAT-LATTE",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Hot Chocolate",
+    "category": "Hot Drinks",
+    "sku": "CAT-HOT-CHOCOLATE",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Dawa Tea",
+    "category": "Hot Drinks",
+    "sku": "CAT-DAWA-TEA",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  },
+  {
+    "name": "Herbal Tea",
+    "category": "Hot Drinks",
+    "sku": "CAT-HERBAL-TEA",
+    "unit": "cup",
+    "cost": 0,
+    "price": 0,
+    "stock": 0,
+    "min_stock": 5
+  }
+]
